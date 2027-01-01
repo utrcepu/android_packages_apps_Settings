@@ -91,4 +91,12 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Kapasitas maksimum</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="refresh_rate_title">Kecepatan refresh</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptif)</string>
+    <string name="refresh_rate_vrr_title">Kecepatan refresh adaptif</string>
+    <string name="refresh_rate_vrr_summary">Menurunkan kecepatan refresh secara otomatis saat layar diam untuk menghemat daya</string>
+    <string name="refresh_rate_footer">Kecepatan refresh yang lebih tinggi membuat tampilan lebih mulus, tetapi meningkatkan konsumsi daya</string>
+    <string name="keywords_refresh_rate">refresh, kecepatan, mulus, adaptif, puncak, 60hz, 90hz, 120hz</string>
+    <string name="lift_to_wake_summary">Nyalakan layar saat perangkat diangkat. Otomatis dijeda saat berjalan atau dalam perjalanan</string>
 </resources>
